@@ -1145,17 +1145,582 @@
         <span>My Food Map</span>
       </a>
 
-      <nav class="nav-links" aria-label="主導覽列" id="desktopNav"></nav>
+      <nav class="nav-links" aria-label="主導覽列" id="desktopNav">
+        <a href="#/" class="nav-link active">首頁</a>
+        <a href="#/category/snacks" class="nav-link ">台灣小吃</a><a href="#/category/restaurants" class="nav-link ">餐廳</a><a href="#/category/desserts" class="nav-link ">甜點</a><a href="#/category/drinks" class="nav-link ">飲料</a>
+        <a href="#/wheel" class="nav-link wheel-accent ">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
+          <span>食物轉盤</span>
+        </a>
+        <a href="#/favorites" class="nav-link ">
+          <span>口袋名單</span>
+          
+        </a>
+      </nav>
 
       <button class="menu-toggle" id="menuToggle" aria-label="開啟選單" aria-expanded="false">
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
       </button>
     </div>
-    <nav class="mobile-menu" id="mobileNav" aria-label="手機版導覽列"></nav>
+    <nav class="mobile-menu" id="mobileNav" aria-label="手機版導覽列">
+        <a href="#/" class="nav-link active">首頁</a>
+        <a href="#/category/snacks" class="nav-link ">台灣小吃</a><a href="#/category/restaurants" class="nav-link ">餐廳</a><a href="#/category/desserts" class="nav-link ">甜點</a><a href="#/category/drinks" class="nav-link ">飲料</a>
+        <a href="#/wheel" class="nav-link wheel-accent ">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
+          <span>食物轉盤</span>
+        </a>
+        <a href="#/favorites" class="nav-link ">
+          <span>口袋名單</span>
+          
+        </a>
+      </nav>
   </header>
 
   <!-- 主要內容區 -->
-  <main id="app"></main>
+  <main id="app">
+        <!-- 主視覺 -->
+        <section class="hero">
+          <div class="hero-bg-pattern"></div>
+          <div class="container hero-content">
+            <div class="hero-badge">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span>台灣日常美食探索指南</span>
+            </div>
+            <h1>探索美食，發現生活中的美味</h1>
+            <p>帶你認識各種美食，找到屬於自己的美味地圖</p>
+            <a href="#categoriesSection" class="btn-primary" id="exploreBtn">
+              <span>探索美食</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+          </div>
+        </section>
+
+        <!-- 美食分類入口 -->
+        <section class="section" id="categoriesSection">
+          <div class="container">
+            <div class="section-header">
+              <div>
+                <h2 class="section-title">美食分類</h2>
+                <p class="section-subtitle">選擇今天想吃的主題，快速瀏覽精選推薦</p>
+              </div>
+            </div>
+            <div class="categories-grid">
+              
+                  <a href="#/category/snacks" class="category-card">
+                    <div class="category-icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11h16a1 1 0 0 1 1 1 8 8 0 0 1-8 8h-2a8 8 0 0 1-8-8 1 1 0 0 1 1-1Z"/><path d="M8 7c0-1.5 1-2 1-3.5"/><path d="M12 7c0-1.5 1-2 1-3.5"/><path d="M16 7c0-1.5 1-2 1-3.5"/></svg></div>
+                    <div class="category-name">台灣小吃</div>
+                    <p class="category-desc">巷弄裡的經典滋味，收錄麵類、飯類與各式在地銅板小吃。</p>
+                    <span class="category-meta">
+                      <span>瀏覽 2 篇介紹</span>
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                    </span>
+                  </a>
+                
+                  <a href="#/category/restaurants" class="category-card">
+                    <div class="category-icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/></svg></div>
+                    <div class="category-name">餐廳</div>
+                    <p class="category-desc">聚餐約會首選，精選火鍋、日式料理與炭火燒肉推薦。</p>
+                    <span class="category-meta">
+                      <span>瀏覽 2 篇介紹</span>
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                    </span>
+                  </a>
+                
+                  <a href="#/category/desserts" class="category-card">
+                    <div class="category-icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-8a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8"/><path d="M4 16s.5-1 2-1 2.5 2 4 2 2.5-2 4-2 2.5 2 4 2 2-1 2-1"/><path d="M2 21h20"/><path d="M7 8v3"/><path d="M12 8v3"/><path d="M17 8v3"/></svg></div>
+                    <div class="category-name">甜點</div>
+                    <p class="category-desc">療癒系午後時光，網羅蛋糕、舒芙蕾鬆餅與消暑冰品。</p>
+                    <span class="category-meta">
+                      <span>瀏覽 2 篇介紹</span>
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                    </span>
+                  </a>
+                
+                  <a href="#/category/drinks" class="category-card">
+                    <div class="category-icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v2"/><path d="M14 2v2"/><path d="M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1"/><path d="M6 2v2"/></svg></div>
+                    <div class="category-name">飲料</div>
+                    <p class="category-desc">日常必備儀式感，探索手搖飲、精品咖啡與原葉茶飲。</p>
+                    <span class="category-meta">
+                      <span>瀏覽 2 篇介紹</span>
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                    </span>
+                  </a>
+                
+            </div>
+          </div>
+        </section>
+
+        <!-- 編輯精選／本週推薦（3 筆） -->
+        <section class="section section-soft">
+          <div class="container">
+            <div class="section-header">
+              <div>
+                <h2 class="section-title">編輯精選・本週推薦</h2>
+                <p class="section-subtitle">精挑細選的 3 篇高人氣美食，不知道點什麼看這裡就對了</p>
+              </div>
+            </div>
+            <div class="articles-grid">
+              
+        <article class="article-card" onclick="navigate('#/posts/taiwan-must-eat')">
+          <div class="article-cover" style="background: linear-gradient(135deg, #D97742 0%, #B85224 100%);">
+            <span class="article-cover-badge">台灣小吃・飯類</span>
+            <span class="weekly-badge">本週推薦</span>
+            <button
+              class="fav-btn "
+              onclick="togglePostFavorite(event, 'taiwan-must-eat')"
+              aria-label="加入收藏"
+              title="加入收藏"
+            >
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+            </button>
+            <div style="opacity: 0.92; transform: scale(1.4);" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11h16a1 1 0 0 1 1 1 8 8 0 0 1-8 8h-2a8 8 0 0 1-8-8 1 1 0 0 1 1-1Z"/><path d="M8 7c0-1.5 1-2 1-3.5"/><path d="M12 7c0-1.5 1-2 1-3.5"/><path d="M16 7c0-1.5 1-2 1-3.5"/></svg></div>
+            <span class="article-cover-placeholder-label">圖片示意框</span>
+          </div>
+          <div class="article-body">
+            <div class="article-meta-row">
+              <span class="article-meta-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/></svg> 2026-12-15</span>
+              <span class="article-meta-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg> 台北大安區／永康商圈｜$</span>
+            </div>
+            <h3 class="article-title"><a href="#/posts/taiwan-must-eat">台灣必吃美食</a></h3>
+            <p class="article-highlight">油亮鹹香的慢火滷肉燥配上酥脆蔥抓餅，銅板價就能吃得超滿足。</p>
+            <div class="article-extra">
+              <strong>推薦必點：</strong>手切滷肉飯加半熟蛋、九層塔蔥抓餅
+            </div>
+            <div class="article-tags">
+              <span class="tag-chip"># 銅板美食</span><span class="tag-chip"># 日常必吃</span>
+            </div>
+          </div>
+        </article>
+      
+        <article class="article-card" onclick="navigate('#/posts/dessert-lovers-collection')">
+          <div class="article-cover" style="background: linear-gradient(135deg, #E2875A 0%, #C46036 100%);">
+            <span class="article-cover-badge">甜點・蛋糕</span>
+            <span class="weekly-badge">本週推薦</span>
+            <button
+              class="fav-btn "
+              onclick="togglePostFavorite(event, 'dessert-lovers-collection')"
+              aria-label="加入收藏"
+              title="加入收藏"
+            >
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+            </button>
+            <div style="opacity: 0.92; transform: scale(1.4);" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-8a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8"/><path d="M4 16s.5-1 2-1 2.5 2 4 2 2.5-2 4-2 2.5 2 4 2 2-1 2-1"/><path d="M2 21h20"/><path d="M7 8v3"/><path d="M12 8v3"/><path d="M17 8v3"/></svg></div>
+            <span class="article-cover-placeholder-label">圖片示意框</span>
+          </div>
+          <div class="article-body">
+            <div class="article-meta-row">
+              <span class="article-meta-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/></svg> 2026-12-12</span>
+              <span class="article-meta-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg> 台中西區／勤美草悟道｜$</span>
+            </div>
+            <h3 class="article-title"><a href="#/posts/dessert-lovers-collection">甜點控必收藏！</a></h3>
+            <p class="article-highlight">表層微焦苦甜、中心半熟流心的巴斯克，搭上輕盈如雲朵的現烤舒芙蕾。</p>
+            <div class="article-extra">
+              <strong>推薦必點：</strong>焦糖巴斯克乳酪蛋糕、伯爵茶舒芙蕾鬆餅
+            </div>
+            <div class="article-tags">
+              <span class="tag-chip"># 下午茶</span><span class="tag-chip"># 約會推薦</span>
+            </div>
+          </div>
+        </article>
+      
+        <article class="article-card" onclick="navigate('#/posts/winter-stone-hotpot')">
+          <div class="article-cover" style="background: linear-gradient(135deg, #8C6D53 0%, #5C4330 100%);">
+            <span class="article-cover-badge">餐廳・火鍋</span>
+            <span class="weekly-badge">本週推薦</span>
+            <button
+              class="fav-btn "
+              onclick="togglePostFavorite(event, 'winter-stone-hotpot')"
+              aria-label="加入收藏"
+              title="加入收藏"
+            >
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+            </button>
+            <div style="opacity: 0.92; transform: scale(1.4);" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/></svg></div>
+            <span class="article-cover-placeholder-label">圖片示意框</span>
+          </div>
+          <div class="article-body">
+            <div class="article-meta-row">
+              <span class="article-meta-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/></svg> 2026-12-10</span>
+              <span class="article-meta-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg> 新北板橋區／府中商圈｜$</span>
+            </div>
+            <h3 class="article-title"><a href="#/posts/winter-stone-hotpot">爆香暖胃石頭火鍋精選</a></h3>
+            <p class="article-highlight">桌邊現炒洋蔥與乾魷魚的鍋氣湯底，讓每一片涮肉都自帶迷人香氣。</p>
+            <div class="article-extra">
+              <strong>推薦必點：</strong>麻油爆香梅花豬鍋、手工蛋餃
+            </div>
+            <div class="article-tags">
+              <span class="tag-chip"># 適合聚餐</span><span class="tag-chip"># 天冷暖胃</span>
+            </div>
+          </div>
+        </article>
+      
+            </div>
+          </div>
+        </section>
+
+        <!-- 最新文章與即時搜尋 -->
+        <section class="section">
+          <div class="container">
+            <div class="section-header">
+              <div>
+                <h2 class="section-title">最新文章</h2>
+                <p class="section-subtitle">輸入關鍵字或點選情境標籤，即時篩選想吃的美食</p>
+              </div>
+              <div class="search-wrapper">
+                <span class="search-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></span>
+                <input
+                  type="text"
+                  id="homeSearchInput"
+                  class="search-input"
+                  placeholder="搜尋美食、商圈或必點..."
+                  value=""
+                  aria-label="搜尋首頁美食文章"
+                />
+                <button id="homeSearchClear" class="search-clear " aria-label="清除搜尋">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+                </button>
+              </div>
+            </div>
+
+            <div class="filter-group" style="margin-bottom: 22px;" aria-label="首頁情境標籤篩選">
+              
+                <button
+                  class="filter-pill context active"
+                  onclick="setHomeContext('全部')"
+                >全部情境</button>
+              
+                <button
+                  class="filter-pill context "
+                  onclick="setHomeContext('銅板美食')"
+                >銅板美食</button>
+              
+                <button
+                  class="filter-pill context "
+                  onclick="setHomeContext('日常必吃')"
+                >日常必吃</button>
+              
+                <button
+                  class="filter-pill context "
+                  onclick="setHomeContext('下午茶')"
+                >下午茶</button>
+              
+                <button
+                  class="filter-pill context "
+                  onclick="setHomeContext('約會推薦')"
+                >約會推薦</button>
+              
+                <button
+                  class="filter-pill context "
+                  onclick="setHomeContext('適合聚餐')"
+                >適合聚餐</button>
+              
+                <button
+                  class="filter-pill context "
+                  onclick="setHomeContext('天冷暖胃')"
+                >天冷暖胃</button>
+              
+                <button
+                  class="filter-pill context "
+                  onclick="setHomeContext('清爽解膩')"
+                >清爽解膩</button>
+              
+                <button
+                  class="filter-pill context "
+                  onclick="setHomeContext('提神醒腦')"
+                >提神醒腦</button>
+              
+            </div>
+
+            <div id="homeArticlesContainer">
+              <div class="articles-grid">
+        <article class="article-card" onclick="navigate('#/posts/taiwan-must-eat')">
+          <div class="article-cover" style="background: linear-gradient(135deg, #D97742 0%, #B85224 100%);">
+            <span class="article-cover-badge">台灣小吃・飯類</span>
+            
+            <button
+              class="fav-btn "
+              onclick="togglePostFavorite(event, 'taiwan-must-eat')"
+              aria-label="加入收藏"
+              title="加入收藏"
+            >
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+            </button>
+            <div style="opacity: 0.92; transform: scale(1.4);" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11h16a1 1 0 0 1 1 1 8 8 0 0 1-8 8h-2a8 8 0 0 1-8-8 1 1 0 0 1 1-1Z"/><path d="M8 7c0-1.5 1-2 1-3.5"/><path d="M12 7c0-1.5 1-2 1-3.5"/><path d="M16 7c0-1.5 1-2 1-3.5"/></svg></div>
+            <span class="article-cover-placeholder-label">圖片示意框</span>
+          </div>
+          <div class="article-body">
+            <div class="article-meta-row">
+              <span class="article-meta-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/></svg> 2026-12-15</span>
+              <span class="article-meta-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg> 台北大安區／永康商圈｜$</span>
+            </div>
+            <h3 class="article-title"><a href="#/posts/taiwan-must-eat">台灣必吃美食</a></h3>
+            <p class="article-highlight">油亮鹹香的慢火滷肉燥配上酥脆蔥抓餅，銅板價就能吃得超滿足。</p>
+            <div class="article-extra">
+              <strong>推薦必點：</strong>手切滷肉飯加半熟蛋、九層塔蔥抓餅
+            </div>
+            <div class="article-tags">
+              <span class="tag-chip"># 銅板美食</span><span class="tag-chip"># 日常必吃</span>
+            </div>
+          </div>
+        </article>
+      
+        <article class="article-card" onclick="navigate('#/posts/dessert-lovers-collection')">
+          <div class="article-cover" style="background: linear-gradient(135deg, #E2875A 0%, #C46036 100%);">
+            <span class="article-cover-badge">甜點・蛋糕</span>
+            
+            <button
+              class="fav-btn "
+              onclick="togglePostFavorite(event, 'dessert-lovers-collection')"
+              aria-label="加入收藏"
+              title="加入收藏"
+            >
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+            </button>
+            <div style="opacity: 0.92; transform: scale(1.4);" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-8a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8"/><path d="M4 16s.5-1 2-1 2.5 2 4 2 2.5-2 4-2 2.5 2 4 2 2-1 2-1"/><path d="M2 21h20"/><path d="M7 8v3"/><path d="M12 8v3"/><path d="M17 8v3"/></svg></div>
+            <span class="article-cover-placeholder-label">圖片示意框</span>
+          </div>
+          <div class="article-body">
+            <div class="article-meta-row">
+              <span class="article-meta-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/></svg> 2026-12-12</span>
+              <span class="article-meta-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg> 台中西區／勤美草悟道｜$</span>
+            </div>
+            <h3 class="article-title"><a href="#/posts/dessert-lovers-collection">甜點控必收藏！</a></h3>
+            <p class="article-highlight">表層微焦苦甜、中心半熟流心的巴斯克，搭上輕盈如雲朵的現烤舒芙蕾。</p>
+            <div class="article-extra">
+              <strong>推薦必點：</strong>焦糖巴斯克乳酪蛋糕、伯爵茶舒芙蕾鬆餅
+            </div>
+            <div class="article-tags">
+              <span class="tag-chip"># 下午茶</span><span class="tag-chip"># 約會推薦</span>
+            </div>
+          </div>
+        </article>
+      
+        <article class="article-card" onclick="navigate('#/posts/winter-stone-hotpot')">
+          <div class="article-cover" style="background: linear-gradient(135deg, #8C6D53 0%, #5C4330 100%);">
+            <span class="article-cover-badge">餐廳・火鍋</span>
+            
+            <button
+              class="fav-btn "
+              onclick="togglePostFavorite(event, 'winter-stone-hotpot')"
+              aria-label="加入收藏"
+              title="加入收藏"
+            >
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+            </button>
+            <div style="opacity: 0.92; transform: scale(1.4);" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/></svg></div>
+            <span class="article-cover-placeholder-label">圖片示意框</span>
+          </div>
+          <div class="article-body">
+            <div class="article-meta-row">
+              <span class="article-meta-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/></svg> 2026-12-10</span>
+              <span class="article-meta-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg> 新北板橋區／府中商圈｜$</span>
+            </div>
+            <h3 class="article-title"><a href="#/posts/winter-stone-hotpot">爆香暖胃石頭火鍋精選</a></h3>
+            <p class="article-highlight">桌邊現炒洋蔥與乾魷魚的鍋氣湯底，讓每一片涮肉都自帶迷人香氣。</p>
+            <div class="article-extra">
+              <strong>推薦必點：</strong>麻油爆香梅花豬鍋、手工蛋餃
+            </div>
+            <div class="article-tags">
+              <span class="tag-chip"># 適合聚餐</span><span class="tag-chip"># 天冷暖胃</span>
+            </div>
+          </div>
+        </article>
+      
+        <article class="article-card" onclick="navigate('#/posts/midnight-beef-noodles')">
+          <div class="article-cover" style="background: linear-gradient(135deg, #D97742 0%, #B85224 100%);">
+            <span class="article-cover-badge">台灣小吃・麵類</span>
+            
+            <button
+              class="fav-btn "
+              onclick="togglePostFavorite(event, 'midnight-beef-noodles')"
+              aria-label="加入收藏"
+              title="加入收藏"
+            >
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+            </button>
+            <div style="opacity: 0.92; transform: scale(1.4);" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11h16a1 1 0 0 1 1 1 8 8 0 0 1-8 8h-2a8 8 0 0 1-8-8 1 1 0 0 1 1-1Z"/><path d="M8 7c0-1.5 1-2 1-3.5"/><path d="M12 7c0-1.5 1-2 1-3.5"/><path d="M16 7c0-1.5 1-2 1-3.5"/></svg></div>
+            <span class="article-cover-placeholder-label">圖片示意框</span>
+          </div>
+          <div class="article-body">
+            <div class="article-meta-row">
+              <span class="article-meta-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/></svg> 2026-12-06</span>
+              <span class="article-meta-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg> 台北中正區／南門市場周邊｜$</span>
+            </div>
+            <h3 class="article-title"><a href="#/posts/midnight-beef-noodles">暖心紅燒牛肉麵地圖</a></h3>
+            <p class="article-highlight">牛骨與蔬果慢熬八小時的清甜湯頭，搭配燉到入口即化的牛腱心。</p>
+            <div class="article-extra">
+              <strong>推薦必點：</strong>半筋半肉手工寬麵
+            </div>
+            <div class="article-tags">
+              <span class="tag-chip"># 銅板美食</span><span class="tag-chip"># 天冷暖胃</span>
+            </div>
+          </div>
+        </article>
+      
+        <article class="article-card" onclick="navigate('#/posts/japanese-yakiniku-don')">
+          <div class="article-cover" style="background: linear-gradient(135deg, #8C6D53 0%, #5C4330 100%);">
+            <span class="article-cover-badge">餐廳・燒肉</span>
+            
+            <button
+              class="fav-btn "
+              onclick="togglePostFavorite(event, 'japanese-yakiniku-don')"
+              aria-label="加入收藏"
+              title="加入收藏"
+            >
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+            </button>
+            <div style="opacity: 0.92; transform: scale(1.4);" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/></svg></div>
+            <span class="article-cover-placeholder-label">圖片示意框</span>
+          </div>
+          <div class="article-body">
+            <div class="article-meta-row">
+              <span class="article-meta-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/></svg> 2026-12-02</span>
+              <span class="article-meta-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg> 台北中山區／晴光商圈｜$$</span>
+            </div>
+            <h3 class="article-title"><a href="#/posts/japanese-yakiniku-don">職人系日式料理與炭火燒肉</a></h3>
+            <p class="article-highlight">炭火直烤鎖住肉汁，只需沾一點海鹽或現磨山葵就非常驚豔。</p>
+            <div class="article-extra">
+              <strong>推薦必點：</strong>厚切牛舌、炙燒比目魚丼飯
+            </div>
+            <div class="article-tags">
+              <span class="tag-chip"># 適合聚餐</span><span class="tag-chip"># 約會推薦</span>
+            </div>
+          </div>
+        </article>
+      
+        <article class="article-card" onclick="navigate('#/posts/artisan-shaved-ice')">
+          <div class="article-cover" style="background: linear-gradient(135deg, #E2875A 0%, #C46036 100%);">
+            <span class="article-cover-badge">甜點・冰品</span>
+            
+            <button
+              class="fav-btn "
+              onclick="togglePostFavorite(event, 'artisan-shaved-ice')"
+              aria-label="加入收藏"
+              title="加入收藏"
+            >
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+            </button>
+            <div style="opacity: 0.92; transform: scale(1.4);" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-8a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8"/><path d="M4 16s.5-1 2-1 2.5 2 4 2 2.5-2 4-2 2.5 2 4 2 2-1 2-1"/><path d="M2 21h20"/><path d="M7 8v3"/><path d="M12 8v3"/><path d="M17 8v3"/></svg></div>
+            <span class="article-cover-placeholder-label">圖片示意框</span>
+          </div>
+          <div class="article-body">
+            <div class="article-meta-row">
+              <span class="article-meta-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/></svg> 2026-11-28</span>
+              <span class="article-meta-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg> 台南中西區／國華街商圈｜$</span>
+            </div>
+            <h3 class="article-title"><a href="#/posts/artisan-shaved-ice">質感義式冰淇淋與古早味冰品</a></h3>
+            <p class="article-highlight">使用台灣在地水果與茶葉製作，飯後來一份清爽又解膩。</p>
+            <div class="article-extra">
+              <strong>推薦必點：</strong>焙茶義式冰淇淋、黑糖粉粿挫冰
+            </div>
+            <div class="article-tags">
+              <span class="tag-chip"># 清爽解膩</span><span class="tag-chip"># 下午茶</span>
+            </div>
+          </div>
+        </article>
+      
+        <article class="article-card" onclick="navigate('#/posts/pour-over-coffee')">
+          <div class="article-cover" style="background: linear-gradient(135deg, #A38063 0%, #73543C 100%);">
+            <span class="article-cover-badge">飲料・咖啡</span>
+            
+            <button
+              class="fav-btn "
+              onclick="togglePostFavorite(event, 'pour-over-coffee')"
+              aria-label="加入收藏"
+              title="加入收藏"
+            >
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+            </button>
+            <div style="opacity: 0.92; transform: scale(1.4);" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v2"/><path d="M14 2v2"/><path d="M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1"/><path d="M6 2v2"/></svg></div>
+            <span class="article-cover-placeholder-label">圖片示意框</span>
+          </div>
+          <div class="article-body">
+            <div class="article-meta-row">
+              <span class="article-meta-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/></svg> 2026-11-24</span>
+              <span class="article-meta-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg> 台北松山區／民生社區｜$</span>
+            </div>
+            <h3 class="article-title"><a href="#/posts/pour-over-coffee">街角手沖咖啡與拿鐵日常</a></h3>
+            <p class="article-highlight">散發柑橘與花香的乾淨果酸，適合帶上一本書靜靜待一個下午。</p>
+            <div class="article-extra">
+              <strong>推薦必點：</strong>中淺焙衣索比亞手沖、燕麥奶熱拿鐵
+            </div>
+            <div class="article-tags">
+              <span class="tag-chip"># 下午茶</span><span class="tag-chip"># 提神醒腦</span>
+            </div>
+          </div>
+        </article>
+      
+        <article class="article-card" onclick="navigate('#/posts/roasted-oolong-tea')">
+          <div class="article-cover" style="background: linear-gradient(135deg, #A38063 0%, #73543C 100%);">
+            <span class="article-cover-badge">飲料・手搖飲</span>
+            
+            <button
+              class="fav-btn "
+              onclick="togglePostFavorite(event, 'roasted-oolong-tea')"
+              aria-label="加入收藏"
+              title="加入收藏"
+            >
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+            </button>
+            <div style="opacity: 0.92; transform: scale(1.4);" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v2"/><path d="M14 2v2"/><path d="M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1"/><path d="M6 2v2"/></svg></div>
+            <span class="article-cover-placeholder-label">圖片示意框</span>
+          </div>
+          <div class="article-body">
+            <div class="article-meta-row">
+              <span class="article-meta-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/></svg> 2026-11-20</span>
+              <span class="article-meta-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg> 台北信義區／永吉路30巷｜$</span>
+            </div>
+            <h3 class="article-title"><a href="#/posts/roasted-oolong-tea">茶香控必喝：手搖飲與精品茶飲</a></h3>
+            <p class="article-highlight">原葉現萃無糖也不澀口，淡淡茶香回甘超適合配便當或炸物。</p>
+            <div class="article-extra">
+              <strong>推薦必點：</strong>現萃高山烏龍、鐵觀音鮮奶茶加白玉珍珠
+            </div>
+            <div class="article-tags">
+              <span class="tag-chip"># 清爽解膩</span><span class="tag-chip"># 銅板美食</span>
+            </div>
+          </div>
+        </article>
+      </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 個人口袋名單（首頁區塊） -->
+        <section class="section section-soft">
+          <div class="container">
+            <div class="section-header">
+              <div>
+                <h2 class="section-title">我的個人口袋名單</h2>
+                <p class="section-subtitle">免登入即可儲存想吃的美食，隨時查看你的美味清單</p>
+              </div>
+              <a href="#/favorites" class="btn-secondary">查看完整名單</a>
+            </div>
+            
+                <div class="empty-state">
+                  <div class="empty-state-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg></div>
+                  <h3>口袋名單目前是空的</h3>
+                  <p>點擊任一美食卡片的愛心，或在「食物轉盤」抽中美食後加入口袋名單！</p>
+                </div>
+              
+          </div>
+        </section>
+
+        <!-- 不知道吃什麼？導向食物轉盤 -->
+        <section class="section">
+          <div class="container">
+            <div class="wheel-cta-box">
+              <div class="wheel-cta-text">
+                <h2>不知道吃什麼？讓食物轉盤幫你決定</h2>
+                <p>支援全部隨機或指定分類抽取，還能排除不想吃的選項，三秒解決選擇困難。</p>
+              </div>
+              <a href="#/wheel" class="btn-primary">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
+                <span>前往食物轉盤</span>
+              </a>
+            </div>
+          </div>
+        </section>
+      </main>
 
   <!-- 頁尾 -->
   <footer>
@@ -1489,7 +2054,7 @@
               <span class="article-meta-item">${ICONS.calendar} ${item.publishedAt}</span>
               <span class="article-meta-item">${ICONS.mapPin} ${item.area}｜${item.priceRange}</span>
             </div>
-            <h3 class="article-title">${item.title}</h3>
+            <h3 class="article-title"><a href="#/posts/${item.id}">${item.title}</a></h3>
             <p class="article-highlight">${item.highlight}</p>
             <div class="article-extra">
               <strong>推薦必點：</strong>${item.mustOrder}
@@ -1579,10 +2144,10 @@
             </div>
             <h1>探索美食，發現生活中的美味</h1>
             <p>帶你認識各種美食，找到屬於自己的美味地圖</p>
-            <button class="btn-primary" id="exploreBtn">
+            <a href="#categoriesSection" class="btn-primary" id="exploreBtn">
               <span>探索美食</span>
               ${ICONS.arrowRight}
-            </button>
+            </a>
           </div>
         </section>
 
@@ -1599,7 +2164,7 @@
               ${CATEGORIES.map(cat => {
                 const count = FOOD_ITEMS.filter(i => i.category === cat.slug).length;
                 return `
-                  <button class="category-card" onclick="navigate('#/category/${cat.slug}')">
+                  <a href="#/category/${cat.slug}" class="category-card">
                     <div class="category-icon" aria-hidden="true">${ICONS[cat.icon]}</div>
                     <div class="category-name">${cat.name}</div>
                     <p class="category-desc">${cat.description}</p>
@@ -1607,7 +2172,7 @@
                       <span>瀏覽 ${count} 篇介紹</span>
                       ${ICONS.arrowRight}
                     </span>
-                  </button>
+                  </a>
                 `;
               }).join('')}
             </div>
@@ -1676,7 +2241,7 @@
                 <h2 class="section-title">我的個人口袋名單</h2>
                 <p class="section-subtitle">免登入即可儲存想吃的美食，隨時查看你的美味清單</p>
               </div>
-              <button class="btn-secondary" onclick="navigate('#/favorites')">查看完整名單</button>
+              <a href="#/favorites" class="btn-secondary">查看完整名單</a>
             </div>
             ${favList.length > 0
               ? `<div class="articles-grid">${favList.slice(0, 3).map(renderFavoriteCard).join('')}</div>`
@@ -1699,10 +2264,10 @@
                 <h2>不知道吃什麼？讓食物轉盤幫你決定</h2>
                 <p>支援全部隨機或指定分類抽取，還能排除不想吃的選項，三秒解決選擇困難。</p>
               </div>
-              <button class="btn-primary" onclick="navigate('#/wheel')">
+              <a href="#/wheel" class="btn-primary">
                 ${ICONS.compass}
                 <span>前往食物轉盤</span>
-              </button>
+              </a>
             </div>
           </div>
         </section>
