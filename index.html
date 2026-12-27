@@ -3672,7 +3672,7 @@
       document.getElementById('app').innerHTML = `
         <div class="container" style="max-width: 720px; margin: 0 auto; padding: 32px 20px 64px;">
           <h1 class="detail-title">意見回饋</h1>
-          <p style="color: var(--coffee-muted); margin-bottom: 24px;">推薦店家、文章有錯、或對網站的建議，都歡迎告訴我們。送出後會建立一則紀錄，我們會盡快查看。</p>
+          <p style="color: var(--coffee-muted); margin-bottom: 24px;">推薦店家、文章有錯、或對網站的建議，都歡迎告訴我們。按下送出會開啟 GitHub 頁面（需登入 GitHub 帳號），內容已幫你填好，再按 Submit 就完成。</p>
           <div id="feedbackBox">
             <label style="display:block; margin-bottom:16px;">暱稱（選填）
               <input id="fbName" type="text" maxlength="50" placeholder="怎麼稱呼你" style="display:block; width:100%; margin-top:6px; padding:12px; border:1px solid var(--border-color); border-radius:12px; background:var(--bg-card); color:var(--coffee-dark);" />
@@ -3695,32 +3695,22 @@
         </div>`;
     }
 
-    async function submitFeedback() {
-      const btn = document.getElementById('fbSubmit');
+    function submitFeedback() {
       const err = document.getElementById('fbError');
       const message = document.getElementById('fbMessage').value.trim();
       if (message.length < 5) { err.textContent = '回饋內容至少寫 5 個字喔'; return; }
-      btn.disabled = true; btn.textContent = '送出中…'; err.textContent = '';
-      try {
-        const resp = await fetch('/api/feedback', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({
-            name: document.getElementById('fbName').value,
-            email: document.getElementById('fbEmail').value,
-            type: document.getElementById('fbType').value,
-            message,
-            website: document.getElementById('fbWebsite').value
-          })
-        });
-        const data = await resp.json().catch(() => ({}));
-        if (!resp.ok) throw new Error(data.error || '送出失敗，請稍後再試');
-        document.getElementById('feedbackBox').innerHTML =
-          '<div style="background:var(--accent-orange-soft); border-left:4px solid var(--accent-orange); border-radius:12px; padding:20px;"><strong>謝謝你的回饋！</strong><p>已經收到，我們會盡快查看。</p></div>';
-      } catch (e) {
-        err.textContent = e.message;
-        btn.disabled = false; btn.textContent = '送出回饋';
-      }
+      const name = document.getElementById('fbName').value.trim() || '匿名訪客';
+      const email = document.getElementById('fbEmail').value.trim();
+      const type = document.getElementById('fbType').value;
+      const title = '[意見回饋] ' + type + '：' + message.slice(0, 40) + (message.length > 40 ? '…' : '');
+      const body = '**類型**：' + type + '\n**暱稱**：' + name +
+        (email ? '\n**Email**：' + email : '') + '\n\n---\n\n' + message +
+        '\n\n---\n_由網站意見回饋表單填寫_';
+      const url = 'https://github.com/fczxt/taiwan-food-map/issues/new?labels=feedback&title=' +
+        encodeURIComponent(title) + '&body=' + encodeURIComponent(body);
+      window.open(url, '_blank');
+      document.getElementById('feedbackBox').innerHTML =
+        '<div style="background:var(--accent-orange-soft); border-left:4px solid var(--accent-orange); border-radius:12px; padding:20px;"><strong>已開啟 GitHub 頁面</strong><p>在新分頁按綠色的 Submit new issue 就送出了，謝謝你的回饋！如果沒有跳出新分頁，<a href="' + url + '" target="_blank" rel="noopener">點這裡開啟</a>。</p></div>';
     }
 
     function renderApp() {
