@@ -471,6 +471,7 @@
       color: var(--coffee-dark);
       font-size: 0.78rem;
       font-weight: 600;
+      z-index: 2;
     }
 
     .weekly-badge {
@@ -478,6 +479,50 @@
       top: 12px;
       right: 12px;
       padding: 4px 10px;
+      z-index: 2;
+    }
+
+    .article-cover-img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .detail-gallery {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+      margin: 24px 0;
+    }
+
+    .detail-gallery-item {
+      background-color: var(--bg-soft);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+    }
+
+    .detail-gallery-item img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .detail-gallery-caption {
+      padding: 10px 12px;
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: var(--coffee-dark);
+    }
+
+    @media (max-width: 640px) {
+      .detail-gallery {
+        grid-template-columns: 1fr;
+      }
+    }
       border-radius: 999px;
       background-color: var(--accent-orange);
       color: #fff;
@@ -1290,7 +1335,7 @@
                     <div class="category-name">台灣小吃</div>
                     <p class="category-desc">巷弄裡的經典滋味，收錄麵類、飯類與各式在地銅板小吃。</p>
                     <span class="category-meta">
-                      <span>瀏覽 2 篇介紹</span>
+                      <span>瀏覽 3 篇介紹</span>
                       <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
                     </span>
                   </a>
@@ -1340,6 +1385,36 @@
             </div>
             <div class="articles-grid">
               
+        <article class="article-card" onclick="navigate('#/posts/yongkang-food-guide')">
+          <div class="article-cover" style="background: linear-gradient(135deg, #D97742 0%, #B85224 100%);">
+            <span class="article-cover-badge">台灣小吃・小吃</span>
+            <span class="weekly-badge">本週推薦</span>
+            <button
+              class="fav-btn "
+              onclick="togglePostFavorite(event, 'yongkang-food-guide')"
+              aria-label="加入收藏"
+              title="加入收藏"
+            >
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+            </button>
+            <img src="images/scallion-pancake.jpg" alt="台北永康商圈平價美食實測：蔥抓餅、白水豆花、50嵐與思慕昔一次攻略" class="article-cover-img" />
+          </div>
+          <div class="article-body">
+            <div class="article-meta-row">
+              <span class="article-meta-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/></svg> 2026-12-27</span>
+              <span class="article-meta-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg> 台北大安區／永康商圈｜$</span>
+            </div>
+            <h3 class="article-title"><a href="#/posts/yongkang-food-guide">台北永康商圈平價美食實測：蔥抓餅、白水豆花、50嵐與思慕昔一次攻略</a></h3>
+            <p class="article-highlight">實地走訪捷運東門站永康街，用 4 間經典美食與飲料搭配出最順路的散步路線。</p>
+            <div class="article-extra">
+              <strong>推薦必點：</strong>天津蔥抓餅、白水豆花、思慕昔芒果冰、50嵐
+            </div>
+            <div class="article-tags">
+              <span class="tag-chip"># 銅板美食</span><span class="tag-chip"># 散步美食</span>
+            </div>
+          </div>
+        </article>
+      
         <article class="article-card" onclick="navigate('#/posts/taiwan-must-eat')">
           <div class="article-cover" style="background: linear-gradient(135deg, #D97742 0%, #B85224 100%);">
             <span class="article-cover-badge">台灣小吃・飯類</span>
@@ -1435,56 +1510,6 @@
           </div>
         </article>
       
-        <article class="article-card" onclick="navigate('#/posts/winter-stone-hotpot')">
-          <div class="article-cover" style="background: linear-gradient(135deg, #8C6D53 0%, #5C4330 100%);">
-            <span class="article-cover-badge">餐廳・火鍋</span>
-            <span class="weekly-badge">本週推薦</span>
-            <button
-              class="fav-btn "
-              onclick="togglePostFavorite(event, 'winter-stone-hotpot')"
-              aria-label="加入收藏"
-              title="加入收藏"
-            >
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
-            </button>
-            
-        <svg class="food-illustration" viewBox="0 0 300 160" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-          <!-- 熱氣 -->
-          <path d="M115 36 Q109 24 117 14" stroke="#FFFDF9" stroke-opacity="0.75" stroke-width="3" stroke-linecap="round"/>
-          <path d="M150 32 Q144 20 152 10" stroke="#FFFDF9" stroke-opacity="0.75" stroke-width="3" stroke-linecap="round"/>
-          <path d="M185 36 Q179 24 187 14" stroke="#FFFDF9" stroke-opacity="0.75" stroke-width="3" stroke-linecap="round"/>
-          <!-- 鍋耳 -->
-          <path d="M62 84 C48 84 48 98 64 98" stroke="#E4D7C5" stroke-width="5" stroke-linecap="round"/>
-          <path d="M238 84 C252 84 252 98 236 98" stroke="#E4D7C5" stroke-width="5" stroke-linecap="round"/>
-          <!-- 鍋身與湯底 -->
-          <path d="M66 74 H234 C234 124 202 142 150 142 C98 142 66 124 66 74 Z" fill="#4A3525" stroke="#FFFDF9" stroke-width="2.5"/>
-          <ellipse cx="150" cy="74" rx="84" ry="22" fill="#E86A33"/>
-          <!-- 食材 -->
-          <circle cx="116" cy="74" r="14" fill="#6F9A58"/>
-          <circle cx="122" cy="70" r="9" fill="#8AB673"/>
-          <ellipse cx="156" cy="68" rx="18" ry="10" fill="#FDECE4"/>
-          <path d="M144 68 Q156 62 168 68" stroke="#D97742" stroke-width="2.5"/>
-          <ellipse cx="186" cy="78" rx="14" ry="8" fill="#F7D59C"/>
-          <circle cx="144" cy="84" r="7" fill="#FFFDF9"/>
-        </svg>
-      
-          </div>
-          <div class="article-body">
-            <div class="article-meta-row">
-              <span class="article-meta-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/></svg> 2026-12-10</span>
-              <span class="article-meta-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg> 新北板橋區／府中商圈｜$</span>
-            </div>
-            <h3 class="article-title"><a href="#/posts/winter-stone-hotpot">爆香暖胃石頭火鍋精選</a></h3>
-            <p class="article-highlight">桌邊現炒洋蔥與乾魷魚的鍋氣湯底，讓每一片涮肉都自帶迷人香氣。</p>
-            <div class="article-extra">
-              <strong>推薦必點：</strong>麻油爆香梅花豬鍋、手工蛋餃
-            </div>
-            <div class="article-tags">
-              <span class="tag-chip"># 適合聚餐</span><span class="tag-chip"># 天冷暖胃</span>
-            </div>
-          </div>
-        </article>
-      
             </div>
           </div>
         </section>
@@ -1527,6 +1552,11 @@
               
                 <button
                   class="filter-pill context "
+                  onclick="setHomeContext('散步美食')"
+                >散步美食</button>
+              
+                <button
+                  class="filter-pill context "
                   onclick="setHomeContext('日常必吃')"
                 >日常必吃</button>
               
@@ -1564,6 +1594,36 @@
 
             <div id="homeArticlesContainer">
               <div class="articles-grid">
+        <article class="article-card" onclick="navigate('#/posts/yongkang-food-guide')">
+          <div class="article-cover" style="background: linear-gradient(135deg, #D97742 0%, #B85224 100%);">
+            <span class="article-cover-badge">台灣小吃・小吃</span>
+            
+            <button
+              class="fav-btn "
+              onclick="togglePostFavorite(event, 'yongkang-food-guide')"
+              aria-label="加入收藏"
+              title="加入收藏"
+            >
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+            </button>
+            <img src="images/scallion-pancake.jpg" alt="台北永康商圈平價美食實測：蔥抓餅、白水豆花、50嵐與思慕昔一次攻略" class="article-cover-img" />
+          </div>
+          <div class="article-body">
+            <div class="article-meta-row">
+              <span class="article-meta-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/></svg> 2026-12-27</span>
+              <span class="article-meta-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg> 台北大安區／永康商圈｜$</span>
+            </div>
+            <h3 class="article-title"><a href="#/posts/yongkang-food-guide">台北永康商圈平價美食實測：蔥抓餅、白水豆花、50嵐與思慕昔一次攻略</a></h3>
+            <p class="article-highlight">實地走訪捷運東門站永康街，用 4 間經典美食與飲料搭配出最順路的散步路線。</p>
+            <div class="article-extra">
+              <strong>推薦必點：</strong>天津蔥抓餅、白水豆花、思慕昔芒果冰、50嵐
+            </div>
+            <div class="article-tags">
+              <span class="tag-chip"># 銅板美食</span><span class="tag-chip"># 散步美食</span>
+            </div>
+          </div>
+        </article>
+      
         <article class="article-card" onclick="navigate('#/posts/taiwan-must-eat')">
           <div class="article-cover" style="background: linear-gradient(135deg, #D97742 0%, #B85224 100%);">
             <span class="article-cover-badge">台灣小吃・飯類</span>
@@ -2221,6 +2281,32 @@
 
     const FOOD_ITEMS = [
       {
+        id: 'yongkang-food-guide',
+        title: '台北永康商圈平價美食實測：蔥抓餅、白水豆花、50嵐與思慕昔一次攻略',
+        category: 'snacks',
+        subCategory: '小吃',
+        contextTags: ['銅板美食', '散步美食'],
+        area: '台北大安區／永康商圈',
+        priceRange: '$',
+        mustOrder: '天津蔥抓餅、白水豆花、思慕昔芒果冰、50嵐',
+        highlight: '實地走訪捷運東門站永康街，用 4 間經典美食與飲料搭配出最順路的散步路線。',
+        isWeeklyPick: true,
+        useRealImage: true,
+        publishedAt: '2026-12-27',
+        image: 'images/scallion-pancake.jpg',
+        gallery: [
+          { src: 'images/scallion-pancake.jpg', caption: '1. 天津蔥抓餅（誠記旁）— 現煎酥脆九層塔加蛋' },
+          { src: 'images/baishui-douhua.jpg', caption: '2. 白水豆花 — 鹽滷豆花搭麥芽糖花生粉與香菜' },
+          { src: 'images/smoothie-house.jpg', caption: '3. 思慕昔（SMOOTHIE HOUSE）— 永康街招牌芒果雪花冰' },
+          { src: 'images/50lan.jpg', caption: '4. 50嵐（永康街轉角門市）— 經典四季春珍波椰與純茶' }
+        ],
+        content: [
+          '週末想找台北東門站平價小吃，打開網路搜尋卻總是看到動輒四五百元的名店或大排長龍的餐廳嗎？其實在永康商圈的巷弄裡，只要鎖定幾間經典不敗的散步美食與飲料，就能用親民預算吃得心滿意足。',
+          '從捷運東門站 5 號出口走進永康街，最推薦「鹹食墊胃＋傳統豆花／芒果冰＋經典手搖飲」的散步動線：先買一份現煎酥脆的天津蔥抓餅，接著到巷弄轉角品嚐口感綿密的白水豆花，或和朋友合吃一碗思慕昔芒果雪花冰，最後在轉角 50嵐帶一杯飲料收尾。',
+          '錯峰黃金時段建議選在平日下午 14:30～16:30，或是晚間 20:30 後（如同本次實拍時段），觀光客較少、街道寬敞好逛，排隊時間也短很多。'
+        ]
+      },
+      {
         id: 'taiwan-must-eat',
         title: '台灣必吃美食',
         category: 'snacks',
@@ -2464,6 +2550,9 @@
       const iconSvg = cat ? ICONS[cat.icon] : ICONS.utensils;
       const illustration = ILLUSTRATIONS[item.id] || `<div style="opacity: 0.92; transform: scale(1.4);" aria-hidden="true">${iconSvg}</div>`;
       const isFav = FavoritesStore.has(item.id);
+      const coverVisual = item.useRealImage
+        ? `<img src="${item.image}" alt="${escapeHtml(item.title)}" class="article-cover-img" />`
+        : illustration;
 
       return `
         <article class="article-card" onclick="navigate('#/posts/${item.id}')">
@@ -2478,7 +2567,7 @@
             >
               ${isFav ? ICONS.heartFilled : ICONS.heart}
             </button>
-            ${illustration}
+            ${coverVisual}
           </div>
           <div class="article-body">
             <div class="article-meta-row">
@@ -2933,7 +3022,10 @@
             <div class="detail-cover" style="background: ${category ? category.gradient : '#8C6D53'};">
               <span class="article-cover-badge" style="top: 16px; left: 16px;">${category ? category.name : ''}・${item.subCategory}</span>
               ${item.isWeeklyPick ? `<span class="weekly-badge" style="top: 16px; right: 16px;">本週推薦</span>` : ''}
-              ${ILLUSTRATIONS[item.id] || `<div style="transform: scale(1.9); opacity: 0.92;" aria-hidden="true">${category ? ICONS[category.icon] : ICONS.utensils}</div>`}
+              ${item.useRealImage
+                ? `<img src="${item.image}" alt="${escapeHtml(item.title)}" class="article-cover-img" />`
+                : (ILLUSTRATIONS[item.id] || `<div style="transform: scale(1.9); opacity: 0.92;" aria-hidden="true">${category ? ICONS[category.icon] : ICONS.utensils}</div>`)
+              }
             </div>
 
             <div class="detail-content">
@@ -2968,6 +3060,17 @@
               <div class="detail-body">
                 ${item.content.map(paragraph => `<p>${paragraph}</p>`).join('')}
               </div>
+
+              ${item.gallery && item.gallery.length > 0 ? `
+                <div class="detail-gallery">
+                  ${item.gallery.map(g => `
+                    <figure class="detail-gallery-item">
+                      <img src="${g.src}" alt="${escapeHtml(g.caption)}" />
+                      <figcaption class="detail-gallery-caption">${escapeHtml(g.caption)}</figcaption>
+                    </figure>
+                  `).join('')}
+                </div>
+              ` : ''}
 
               <div class="category-switch-tabs" style="margin-top: 26px; padding-top: 20px; border-top: 1px solid var(--border-color);">
                 <span class="filter-label" style="align-self: center;">切換分類：</span>
