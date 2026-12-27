@@ -2587,8 +2587,8 @@
     }
 
     function navigate(hash) {
-      if (hash.startsWith('#/posts/')) {
-        window.location.href = '/posts/' + hash.replace('#/posts/', '') + '/';
+      if (hash === '#/posts/yongkang-food-guide') {
+        window.location.href = '/posts/yongkang-food-guide/';
         return;
       }
       window.location.hash = hash;
@@ -2659,7 +2659,7 @@
               <span class="article-meta-item">${ICONS.calendar} ${item.publishedAt}${item.updatedAt ? `（更新：${item.updatedAt}）` : ''}</span>
               <span class="article-meta-item">${ICONS.mapPin} ${item.area}｜${item.priceRange}</span>
             </div>
-            <h3 class="article-title"><a href="/posts/${item.id}/">${item.title}</a></h3>
+            <h3 class="article-title"><a href="${item.id === 'yongkang-food-guide' ? '/posts/yongkang-food-guide/' : '/#/posts/' + item.id}">${item.title}</a></h3>
             <p class="article-highlight">${item.highlight}</p>
             <div class="article-extra">
               <strong>推薦必點：</strong>${item.mustOrder}
