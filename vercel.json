@@ -1,0 +1,7 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": true,
+  "rewrites": [
+    { "source": "/((?!api/|posts/|images/|public/|robots.txt|sitemap.xml).*)", "destination": "/index.html" }
+  ]
+}

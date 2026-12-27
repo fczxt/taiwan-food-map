@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://fczxt.github.io/taiwan-food-map/sitemap.xml
+Sitemap: https://taiwan-food-map-lime.vercel.app/sitemap.xml

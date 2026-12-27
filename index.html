@@ -4,6 +4,15 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>我的美食地圖 | My Food Map</title>
+  <meta name="description" content="我的美食地圖：台灣美食實吃筆記，永康街美食、台灣小吃、甜點、餐廳與手搖飲推薦，附三餐食物轉盤幫你決定吃什麼。" />
+  <link rel="canonical" href="https://taiwan-food-map-lime.vercel.app/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="我的美食地圖" />
+  <meta property="og:title" content="我的美食地圖 | My Food Map" />
+  <meta property="og:description" content="台灣美食實吃筆記：永康街美食、台灣小吃、甜點、餐廳與手搖飲推薦。" />
+  <meta property="og:url" content="https://taiwan-food-map-lime.vercel.app/" />
+  <meta name="twitter:card" content="summary" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"我的美食地圖","url":"https://taiwan-food-map-lime.vercel.app/","inLanguage":"zh-Hant"}</script>
   <style>
     :root {
       --bg-cream: #FAF6F0;
@@ -942,7 +951,7 @@
       margin: 22px 0;
     }
 
-    .detail-highlight h4 {
+    .detail-highlight .highlight-title {
       color: var(--accent-orange-hover);
       margin-bottom: 4px;
       font-size: 0.95rem;
@@ -1239,8 +1248,8 @@
 
       <nav class="nav-links" aria-label="主導覽列" id="desktopNav">
         <a href="#/" class="nav-link active">首頁</a>
-        <a href="#/category/snacks" class="nav-link ">台灣小吃</a><a href="#/category/restaurants" class="nav-link ">餐廳</a><a href="#/category/desserts" class="nav-link ">甜點</a><a href="#/category/drinks" class="nav-link ">飲料</a>
-        <a href="#/wheel" class="nav-link wheel-accent ">
+        <a href="/#/category/snacks" class="nav-link ">台灣小吃</a><a href="/#/category/restaurants" class="nav-link ">餐廳</a><a href="/#/category/desserts" class="nav-link ">甜點</a><a href="/#/category/drinks" class="nav-link ">飲料</a>
+        <a href="/#/wheel" class="nav-link wheel-accent ">
           <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
           <span>食物轉盤</span>
         </a>
@@ -1256,8 +1265,8 @@
     </div>
     <nav class="mobile-menu" id="mobileNav" aria-label="手機版導覽列">
         <a href="#/" class="nav-link active">首頁</a>
-        <a href="#/category/snacks" class="nav-link ">台灣小吃</a><a href="#/category/restaurants" class="nav-link ">餐廳</a><a href="#/category/desserts" class="nav-link ">甜點</a><a href="#/category/drinks" class="nav-link ">飲料</a>
-        <a href="#/wheel" class="nav-link wheel-accent ">
+        <a href="/#/category/snacks" class="nav-link ">台灣小吃</a><a href="/#/category/restaurants" class="nav-link ">餐廳</a><a href="/#/category/desserts" class="nav-link ">甜點</a><a href="/#/category/drinks" class="nav-link ">飲料</a>
+        <a href="/#/wheel" class="nav-link wheel-accent ">
           <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
           <span>食物轉盤</span>
         </a>
@@ -1332,7 +1341,7 @@
             </div>
             <div class="categories-grid">
               
-                  <a href="#/category/snacks" class="category-card">
+                  <a href="/#/category/snacks" class="category-card">
                     <div class="category-icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11h16a1 1 0 0 1 1 1 8 8 0 0 1-8 8h-2a8 8 0 0 1-8-8 1 1 0 0 1 1-1Z"/><path d="M8 7c0-1.5 1-2 1-3.5"/><path d="M12 7c0-1.5 1-2 1-3.5"/><path d="M16 7c0-1.5 1-2 1-3.5"/></svg></div>
                     <div class="category-name">台灣小吃</div>
                     <p class="category-desc">巷弄裡的經典滋味，收錄麵類、飯類與各式在地銅板小吃。</p>
@@ -1342,7 +1351,7 @@
                     </span>
                   </a>
                 
-                  <a href="#/category/restaurants" class="category-card">
+                  <a href="/#/category/restaurants" class="category-card">
                     <div class="category-icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/></svg></div>
                     <div class="category-name">餐廳</div>
                     <p class="category-desc">聚餐約會首選，精選火鍋、日式料理與炭火燒肉推薦。</p>
@@ -1352,7 +1361,7 @@
                     </span>
                   </a>
                 
-                  <a href="#/category/desserts" class="category-card">
+                  <a href="/#/category/desserts" class="category-card">
                     <div class="category-icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-8a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8"/><path d="M4 16s.5-1 2-1 2.5 2 4 2 2.5-2 4-2 2.5 2 4 2 2-1 2-1"/><path d="M2 21h20"/><path d="M7 8v3"/><path d="M12 8v3"/><path d="M17 8v3"/></svg></div>
                     <div class="category-name">甜點</div>
                     <p class="category-desc">療癒系午後時光，網羅蛋糕、舒芙蕾鬆餅與消暑冰品。</p>
@@ -1362,7 +1371,7 @@
                     </span>
                   </a>
                 
-                  <a href="#/category/drinks" class="category-card">
+                  <a href="/#/category/drinks" class="category-card">
                     <div class="category-icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v2"/><path d="M14 2v2"/><path d="M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1"/><path d="M6 2v2"/></svg></div>
                     <div class="category-name">飲料</div>
                     <p class="category-desc">日常必備儀式感，探索手搖飲、精品咖啡與原葉茶飲。</p>
@@ -1399,14 +1408,14 @@
             >
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
             </button>
-            <img src="images/scallion-pancake.jpg" alt="台北永康商圈平價美食實測：蔥抓餅、白水豆花、50嵐與思慕昔一次攻略" class="article-cover-img" />
+            <img src="/images/scallion-pancake.jpg" alt="台北永康商圈平價美食實測：蔥抓餅、白水豆花、50嵐與思慕昔一次攻略" class="article-cover-img" />
           </div>
           <div class="article-body">
             <div class="article-meta-row">
               <span class="article-meta-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/></svg> 2026-12-27</span>
               <span class="article-meta-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg> 台北大安區／永康商圈｜$</span>
             </div>
-            <h3 class="article-title"><a href="#/posts/yongkang-food-guide">台北永康商圈平價美食實測：蔥抓餅、白水豆花、50嵐與思慕昔一次攻略</a></h3>
+            <h3 class="article-title"><a href="/posts/yongkang-food-guide/">台北永康商圈平價美食實測：蔥抓餅、白水豆花、50嵐與思慕昔一次攻略</a></h3>
             <p class="article-highlight">實地走訪捷運東門站永康街，用 4 間經典美食與飲料搭配出最順路的散步路線。</p>
             <div class="article-extra">
               <strong>推薦必點：</strong>天津蔥抓餅、白水豆花、思慕昔芒果冰、50嵐
@@ -1457,7 +1466,7 @@
               <span class="article-meta-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/></svg> 2026-12-15</span>
               <span class="article-meta-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg> 台北大安區／永康商圈｜$</span>
             </div>
-            <h3 class="article-title"><a href="#/posts/taiwan-must-eat">台灣必吃美食</a></h3>
+            <h3 class="article-title"><a href="/posts/taiwan-must-eat/">台灣必吃美食</a></h3>
             <p class="article-highlight">油亮鹹香的慢火滷肉燥配上酥脆蔥抓餅，銅板價就能吃得超滿足。</p>
             <div class="article-extra">
               <strong>推薦必點：</strong>手切滷肉飯加半熟蛋、九層塔蔥抓餅
@@ -1501,7 +1510,7 @@
               <span class="article-meta-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/></svg> 2026-12-12</span>
               <span class="article-meta-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg> 台中西區／勤美草悟道｜$</span>
             </div>
-            <h3 class="article-title"><a href="#/posts/dessert-lovers-collection">甜點控必收藏！</a></h3>
+            <h3 class="article-title"><a href="/posts/dessert-lovers-collection/">甜點控必收藏！</a></h3>
             <p class="article-highlight">表層微焦苦甜、中心半熟流心的巴斯克，搭上輕盈如雲朵的現烤舒芙蕾。</p>
             <div class="article-extra">
               <strong>推薦必點：</strong>焦糖巴斯克乳酪蛋糕、伯爵茶舒芙蕾鬆餅
@@ -1608,14 +1617,14 @@
             >
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
             </button>
-            <img src="images/scallion-pancake.jpg" alt="台北永康商圈平價美食實測：蔥抓餅、白水豆花、50嵐與思慕昔一次攻略" class="article-cover-img" />
+            <img src="/images/scallion-pancake.jpg" alt="台北永康商圈平價美食實測：蔥抓餅、白水豆花、50嵐與思慕昔一次攻略" class="article-cover-img" />
           </div>
           <div class="article-body">
             <div class="article-meta-row">
               <span class="article-meta-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/></svg> 2026-12-27</span>
               <span class="article-meta-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg> 台北大安區／永康商圈｜$</span>
             </div>
-            <h3 class="article-title"><a href="#/posts/yongkang-food-guide">台北永康商圈平價美食實測：蔥抓餅、白水豆花、50嵐與思慕昔一次攻略</a></h3>
+            <h3 class="article-title"><a href="/posts/yongkang-food-guide/">台北永康商圈平價美食實測：蔥抓餅、白水豆花、50嵐與思慕昔一次攻略</a></h3>
             <p class="article-highlight">實地走訪捷運東門站永康街，用 4 間經典美食與飲料搭配出最順路的散步路線。</p>
             <div class="article-extra">
               <strong>推薦必點：</strong>天津蔥抓餅、白水豆花、思慕昔芒果冰、50嵐
@@ -1666,7 +1675,7 @@
               <span class="article-meta-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/></svg> 2026-12-15</span>
               <span class="article-meta-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg> 台北大安區／永康商圈｜$</span>
             </div>
-            <h3 class="article-title"><a href="#/posts/taiwan-must-eat">台灣必吃美食</a></h3>
+            <h3 class="article-title"><a href="/posts/taiwan-must-eat/">台灣必吃美食</a></h3>
             <p class="article-highlight">油亮鹹香的慢火滷肉燥配上酥脆蔥抓餅，銅板價就能吃得超滿足。</p>
             <div class="article-extra">
               <strong>推薦必點：</strong>手切滷肉飯加半熟蛋、九層塔蔥抓餅
@@ -1710,7 +1719,7 @@
               <span class="article-meta-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/></svg> 2026-12-12</span>
               <span class="article-meta-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg> 台中西區／勤美草悟道｜$</span>
             </div>
-            <h3 class="article-title"><a href="#/posts/dessert-lovers-collection">甜點控必收藏！</a></h3>
+            <h3 class="article-title"><a href="/posts/dessert-lovers-collection/">甜點控必收藏！</a></h3>
             <p class="article-highlight">表層微焦苦甜、中心半熟流心的巴斯克，搭上輕盈如雲朵的現烤舒芙蕾。</p>
             <div class="article-extra">
               <strong>推薦必點：</strong>焦糖巴斯克乳酪蛋糕、伯爵茶舒芙蕾鬆餅
@@ -1760,7 +1769,7 @@
               <span class="article-meta-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/></svg> 2026-12-10</span>
               <span class="article-meta-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg> 新北板橋區／府中商圈｜$</span>
             </div>
-            <h3 class="article-title"><a href="#/posts/winter-stone-hotpot">爆香暖胃石頭火鍋精選</a></h3>
+            <h3 class="article-title"><a href="/posts/winter-stone-hotpot/">爆香暖胃石頭火鍋精選</a></h3>
             <p class="article-highlight">桌邊現炒洋蔥與乾魷魚的鍋氣湯底，讓每一片涮肉都自帶迷人香氣。</p>
             <div class="article-extra">
               <strong>推薦必點：</strong>麻油爆香梅花豬鍋、手工蛋餃
@@ -1806,7 +1815,7 @@
               <span class="article-meta-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/></svg> 2026-12-06</span>
               <span class="article-meta-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg> 台北中正區／南門市場周邊｜$</span>
             </div>
-            <h3 class="article-title"><a href="#/posts/midnight-beef-noodles">暖心紅燒牛肉麵地圖</a></h3>
+            <h3 class="article-title"><a href="/posts/midnight-beef-noodles/">暖心紅燒牛肉麵地圖</a></h3>
             <p class="article-highlight">牛骨與蔬果慢熬八小時的清甜湯頭，搭配燉到入口即化的牛腱心。</p>
             <div class="article-extra">
               <strong>推薦必點：</strong>半筋半肉手工寬麵
@@ -1850,7 +1859,7 @@
               <span class="article-meta-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/></svg> 2026-12-02</span>
               <span class="article-meta-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg> 台北中山區／晴光商圈｜$$</span>
             </div>
-            <h3 class="article-title"><a href="#/posts/japanese-yakiniku-don">職人系日式料理與炭火燒肉</a></h3>
+            <h3 class="article-title"><a href="/posts/japanese-yakiniku-don/">職人系日式料理與炭火燒肉</a></h3>
             <p class="article-highlight">炭火直烤鎖住肉汁，只需沾一點海鹽或現磨山葵就非常驚豔。</p>
             <div class="article-extra">
               <strong>推薦必點：</strong>厚切牛舌、炙燒比目魚丼飯
@@ -1895,7 +1904,7 @@
               <span class="article-meta-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/></svg> 2026-11-28</span>
               <span class="article-meta-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg> 台南中西區／國華街商圈｜$</span>
             </div>
-            <h3 class="article-title"><a href="#/posts/artisan-shaved-ice">質感義式冰淇淋與古早味冰品</a></h3>
+            <h3 class="article-title"><a href="/posts/artisan-shaved-ice/">質感義式冰淇淋與古早味冰品</a></h3>
             <p class="article-highlight">使用台灣在地水果與茶葉製作，飯後來一份清爽又解膩。</p>
             <div class="article-extra">
               <strong>推薦必點：</strong>焙茶義式冰淇淋、黑糖粉粿挫冰
@@ -1939,7 +1948,7 @@
               <span class="article-meta-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/></svg> 2026-11-24</span>
               <span class="article-meta-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg> 台北松山區／民生社區｜$</span>
             </div>
-            <h3 class="article-title"><a href="#/posts/pour-over-coffee">街角手沖咖啡與拿鐵日常</a></h3>
+            <h3 class="article-title"><a href="/posts/pour-over-coffee/">街角手沖咖啡與拿鐵日常</a></h3>
             <p class="article-highlight">散發柑橘與花香的乾淨果酸，適合帶上一本書靜靜待一個下午。</p>
             <div class="article-extra">
               <strong>推薦必點：</strong>中淺焙衣索比亞手沖、燕麥奶熱拿鐵
@@ -1987,7 +1996,7 @@
               <span class="article-meta-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/></svg> 2026-11-20</span>
               <span class="article-meta-item"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg> 台北信義區／永吉路30巷｜$</span>
             </div>
-            <h3 class="article-title"><a href="#/posts/roasted-oolong-tea">茶香控必喝：手搖飲與精品茶飲</a></h3>
+            <h3 class="article-title"><a href="/posts/roasted-oolong-tea/">茶香控必喝：手搖飲與精品茶飲</a></h3>
             <p class="article-highlight">原葉現萃無糖也不澀口，淡淡茶香回甘超適合配便當或炸物。</p>
             <div class="article-extra">
               <strong>推薦必點：</strong>現萃高山烏龍、鐵觀音鮮奶茶加白玉珍珠
@@ -2030,7 +2039,7 @@
                 <h2>不知道吃什麼？讓食物轉盤幫你決定</h2>
                 <p>支援全部隨機或指定分類抽取，還能排除不想吃的選項，三秒解決選擇困難。</p>
               </div>
-              <a href="#/wheel" class="btn-primary">
+              <a href="/#/wheel" class="btn-primary">
                 <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
                 <span>前往食物轉盤</span>
               </a>
@@ -2295,38 +2304,50 @@
         isWeeklyPick: true,
         useRealImage: true,
         publishedAt: '2026-12-27',
+        updatedAt: '2026-12-28',
         image: 'images/scallion-pancake.jpg',
+        imageAlt: '台北永康商圈天津蔥抓餅攤位實拍',
         richContent: `
+          <p><strong>永康街美食必吃四間：天津蔥抓餅、白水豆花、思慕昔芒果雪花冰、50嵐。</strong>搭捷運到東門站，從 5 號出口走進永康街，依「鹹食墊胃＋豆花／芒果冰＋手搖飲」的順序吃最順路；平日下午 14:30～16:30 或晚間 20:30 後人潮最少。</p>
           <p>週末想找<strong>台北東門站平價小吃</strong>，打開網路搜尋卻總是看到動輒四五百元的名店或大排長龍的餐廳嗎？其實在永康商圈的巷弄裡，只要鎖定幾間經典不敗的散步美食與飲料，就能用親民預算吃得心滿意足。這篇文章整理出 <strong>天津蔥抓餅、白水豆花、50嵐、思慕昔</strong> 四間實地走訪的<strong>永康街銅板美食</strong>路線，帶你避開尖峰人潮，快速找到屬於自己的<strong>台灣必吃美食推薦</strong>清單。</p>
 
           <h2 style="color: var(--coffee-dark); margin: 28px 0 12px; font-size: 1.35rem;">永康商圈必吃散步美食怎麼搭最順路？</h2>
           <p>從捷運東門站 5 號出口走進永康街，最推薦「<strong>鹹食墊胃＋傳統豆花／芒果冰＋經典手搖飲</strong>」的散步動線：</p>
+          <table style="border-collapse: collapse; width: 100%; margin: 16px 0;">
+            <thead><tr><th style="border: 1px solid var(--border-color); padding: 10px 12px; text-align: left;">順序</th><th style="border: 1px solid var(--border-color); padding: 10px 12px; text-align: left;">店名</th><th style="border: 1px solid var(--border-color); padding: 10px 12px; text-align: left;">必點</th><th style="border: 1px solid var(--border-color); padding: 10px 12px; text-align: left;">類型</th></tr></thead>
+            <tbody>
+              <tr><td style="border: 1px solid var(--border-color); padding: 10px 12px;">1</td><td style="border: 1px solid var(--border-color); padding: 10px 12px;">天津蔥抓餅（誠記旁）</td><td style="border: 1px solid var(--border-color); padding: 10px 12px;">九層塔加蛋、起司蛋蔥抓餅</td><td style="border: 1px solid var(--border-color); padding: 10px 12px;">鹹食小吃</td></tr>
+              <tr><td style="border: 1px solid var(--border-color); padding: 10px 12px;">2</td><td style="border: 1px solid var(--border-color); padding: 10px 12px;">白水豆花</td><td style="border: 1px solid var(--border-color); padding: 10px 12px;">麥芽糖花生粉香菜豆花</td><td style="border: 1px solid var(--border-color); padding: 10px 12px;">甜點</td></tr>
+              <tr><td style="border: 1px solid var(--border-color); padding: 10px 12px;">3</td><td style="border: 1px solid var(--border-color); padding: 10px 12px;">思慕昔（SMOOTHIE HOUSE）</td><td style="border: 1px solid var(--border-color); padding: 10px 12px;">芒果雪花冰</td><td style="border: 1px solid var(--border-color); padding: 10px 12px;">冰品</td></tr>
+              <tr><td style="border: 1px solid var(--border-color); padding: 10px 12px;">4</td><td style="border: 1px solid var(--border-color); padding: 10px 12px;">50嵐（永康街轉角門市）</td><td style="border: 1px solid var(--border-color); padding: 10px 12px;">四季春＋珍波椰（1號）、波霸紅茶拿鐵</td><td style="border: 1px solid var(--border-color); padding: 10px 12px;">手搖飲</td></tr>
+            </tbody>
+          </table>
 
           <h3 style="color: var(--coffee-dark); margin: 22px 0 8px; font-size: 1.15rem;">1. 天津蔥抓餅（誠記旁）</h3>
           <p>永康街最經典的排隊散步小點，外皮煎得金黃酥脆、內層保有 Q 彈層次。點一份<strong>九層塔加蛋</strong>或<strong>起司蛋</strong>，現煎熱騰騰拿到手立刻就能邊走邊吃，銅板價就能先墊飽肚子。</p>
           <figure class="detail-gallery-item" style="margin: 12px 0 22px;">
-            <img src="images/scallion-pancake.jpg" alt="台北永康商圈天津蔥抓餅攤位實拍" style="height: auto;" />
+            <img src="/images/scallion-pancake.jpg" alt="台北永康商圈天津蔥抓餅攤位實拍" style="height: auto;" />
             <figcaption class="detail-gallery-caption">天津蔥抓餅（誠記旁）店面實拍</figcaption>
           </figure>
 
           <h3 style="color: var(--coffee-dark); margin: 22px 0 8px; font-size: 1.15rem;">2. 白水豆花</h3>
           <p>隱身在永康巷弄轉角、帶著日式木質門簾氛圍的排隊名店。使用宜蘭雪山泉水與鹽滷製作的豆花口感綿密滑嫩，最大特色是<strong>麥芽糖花生粉搭配香菜</strong>（不吃香菜可提前告知），甜而不膩又帶有堅果香氣，是許多人來永康街必訪的招牌甜品。</p>
           <figure class="detail-gallery-item" style="margin: 12px 0 22px;">
-            <img src="images/baishui-douhua.jpg" alt="台北永康商圈白水豆花店面實拍" style="height: auto;" />
+            <img src="/images/baishui-douhua.jpg" alt="台北永康商圈白水豆花店面實拍" style="height: auto;" />
             <figcaption class="detail-gallery-caption">白水豆花店面實拍</figcaption>
           </figure>
 
           <h3 style="color: var(--coffee-dark); margin: 22px 0 8px; font-size: 1.15rem;">3. 思慕昔（SMOOTHIE HOUSE）</h3>
           <p>永康街指標性的黃色轉角冰店，如果是兩位以上同行，非常推薦合點一碗<strong>芒果雪花冰</strong>或季節水果冰。雪花冰底入口即化，配上新鮮果肉與奶酪，吃完鹹食後來一碗特別消暑解膩。</p>
           <figure class="detail-gallery-item" style="margin: 12px 0 22px;">
-            <img src="images/smoothie-house.jpg" alt="台北永康商圈思慕昔芒果冰店面實拍" style="height: auto;" />
+            <img src="/images/smoothie-house.jpg" alt="台北永康商圈思慕昔芒果冰店面實拍" style="height: auto;" />
             <figcaption class="detail-gallery-caption">思慕昔（SMOOTHIE HOUSE）店面實拍</figcaption>
           </figure>
 
           <h3 style="color: var(--coffee-dark); margin: 22px 0 8px; font-size: 1.15rem;">4. 50嵐（永康街轉角門市）</h3>
           <p>逛完街想帶一杯飲料回家，轉角就有亮眼的 50嵐。經典的<strong>四季春＋珍波椰（1號）</strong>、<strong>波霸紅茶拿鐵</strong>或<strong>微糖微冰純茶</strong>，價格透明、品質穩定，當作這趟美食散步的收尾剛剛好。</p>
           <figure class="detail-gallery-item" style="margin: 12px 0 22px;">
-            <img src="images/50lan.jpg" alt="台北永康商圈50嵐轉角門市實拍" style="height: auto;" />
+            <img src="/images/50lan.jpg" alt="台北永康商圈50嵐轉角門市實拍" style="height: auto;" />
             <figcaption class="detail-gallery-caption">50嵐（永康街轉角門市）實拍</figcaption>
           </figure>
 
@@ -2336,15 +2357,23 @@
           ・<strong>錯峰黃金時段 B｜晚間 20:30 後（如同本次實拍時段）</strong>：觀光客陸續離開後，街道寬敞好逛，白水豆花與思慕昔也更容易直接入座或快速外帶。</p>
 
           <h2 style="color: var(--coffee-dark); margin: 28px 0 12px; font-size: 1.35rem;">還是決定不了吃哪一間？用《我的美食地圖》三餐食物轉盤一秒抽籤</h2>
-          <p>每次和朋友約在東門站出口集合，站在街口卻陷入「今天到底要吃蔥抓餅、豆花還是直接喝手搖飲」的選擇困難嗎？你可以直接打開本網站的 <a href="#/wheel" style="color: var(--accent-orange); font-weight: 600;">三餐食物轉盤</a>：</p>
+          <p>每次和朋友約在東門站出口集合，站在街口卻陷入「今天到底要吃蔥抓餅、豆花還是直接喝手搖飲」的選擇困難嗎？你可以直接打開本網站的 <a href="/#/wheel" style="color: var(--accent-orange); font-weight: 600;">三餐食物轉盤</a>：</p>
           <p>1. 依照當下時段切換 <strong>早餐轉盤／午餐轉盤／晚餐轉盤</strong>。<br>
           2. 在右側清單<strong>取消勾選</strong>今天不想吃的食物，或直接<strong>新增</strong>你眼前的「白水豆花」「思慕昔」「50嵐」等選項。<br>
           3. 按下「開始轉動」，抽中後點擊「加入口袋名單」，就能存在瀏覽器裡下次繼續吃！</p>
 
+          <h2 style="color: var(--coffee-dark); margin: 28px 0 12px; font-size: 1.35rem;">永康街美食常見問題</h2>
+          <h3 style="color: var(--coffee-dark); margin: 22px 0 8px; font-size: 1.15rem;">永康街美食必吃有哪些？</h3>
+          <p>永康街美食必吃四間：天津蔥抓餅、白水豆花、思慕昔（芒果雪花冰）與 50嵐，從捷運東門站 5 號出口走進永康街依序吃最順路。</p>
+          <h3 style="color: var(--coffee-dark); margin: 22px 0 8px; font-size: 1.15rem;">捷運東門站到永康街怎麼走？</h3>
+          <p>搭捷運到東門站，從 5 號出口走進永康街即可，天津蔥抓餅、白水豆花、思慕昔與 50嵐都在永康商圈巷弄與轉角。</p>
+          <h3 style="color: var(--coffee-dark); margin: 22px 0 8px; font-size: 1.15rem;">永康街美食需要排隊嗎？什麼時段人最少？</h3>
+          <p>假日 12:00～13:30 與 18:00～19:30 最容易排隊；平日下午 14:30～16:30 或晚間 20:30 後人潮最少，通常不用排隊超過 15 分鐘。</p>
+
           <div style="background-color: var(--bg-soft); padding: 16px 20px; border-radius: 12px; border-left: 4px solid var(--accent-orange); margin-top: 24px; font-size: 0.94rem;">
             <strong>延伸閱讀與參考資料：</strong><br>
-            ・站內分類探索：<a href="#/category/snacks" style="color: var(--accent-orange); font-weight: 600;">台灣小吃分類頁</a> ｜ <a href="#/category/desserts" style="color: var(--accent-orange); font-weight: 600;">甜點分類頁</a><br>
-            ・站內決策工具：<a href="#/wheel" style="color: var(--accent-orange); font-weight: 600;">三餐食物轉盤</a><br>
+            ・站內分類探索：<a href="/#/category/snacks" style="color: var(--accent-orange); font-weight: 600;">台灣小吃分類頁</a> ｜ <a href="/#/category/desserts" style="color: var(--accent-orange); font-weight: 600;">甜點分類頁</a><br>
+            ・站內決策工具：<a href="/#/wheel" style="color: var(--accent-orange); font-weight: 600;">三餐食物轉盤</a><br>
             ・外部背景資料：<a href="https://www.taiwan.net.tw/" target="_blank" rel="noopener" style="color: var(--accent-orange); font-weight: 600;">交通部觀光署「台灣觀光資訊網」</a>
           </div>
         `,
@@ -2545,16 +2574,23 @@
     }
 
     function parseRoute() {
+      const pathMatch = window.location.pathname.match(/^\/posts\/([a-z0-9-]+)\/?$/);
+      if (pathMatch && !window.location.hash) return { view: 'post', id: pathMatch[1] };
       const hash = window.location.hash || '#/';
       const path = hash.replace(/^#/, '');
       if (path.startsWith('/category/')) return { view: 'category', slug: path.replace('/category/', '') };
       if (path.startsWith('/posts/')) return { view: 'post', id: path.replace('/posts/', '') };
       if (path === '/wheel') return { view: 'wheel' };
       if (path === '/favorites') return { view: 'favorites' };
+      if (path === '/feedback') return { view: 'feedback' };
       return { view: 'home' };
     }
 
     function navigate(hash) {
+      if (hash.startsWith('#/posts/')) {
+        window.location.href = '/posts/' + hash.replace('#/posts/', '') + '/';
+        return;
+      }
       window.location.hash = hash;
       closeMobileMenu();
       window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -2567,19 +2603,22 @@
       const favCount = FavoritesStore.getAll().length;
       const catLinks = CATEGORIES.map(cat => {
         const active = route.view === 'category' && route.slug === cat.slug ? 'active' : '';
-        return `<a href="#/category/${cat.slug}" class="nav-link ${active}">${cat.name}</a>`;
+        return `<a href="/#/category/${cat.slug}" class="nav-link ${active}">${cat.name}</a>`;
       }).join('');
 
       const navHtml = `
         <a href="#/" class="nav-link ${route.view === 'home' ? 'active' : ''}">首頁</a>
         ${catLinks}
-        <a href="#/wheel" class="nav-link wheel-accent ${route.view === 'wheel' ? 'active' : ''}">
+        <a href="/#/wheel" class="nav-link wheel-accent ${route.view === 'wheel' ? 'active' : ''}">
           ${ICONS.compass}
           <span>食物轉盤</span>
         </a>
         <a href="#/favorites" class="nav-link ${route.view === 'favorites' ? 'active' : ''}">
           <span>口袋名單</span>
           ${favCount > 0 ? `<span class="nav-badge">${favCount}</span>` : ''}
+        </a>
+        <a href="#/feedback" class="nav-link ${route.view === 'feedback' ? 'active' : ''}">
+          <span>意見回饋</span>
         </a>
       `;
 
@@ -2597,7 +2636,7 @@
       const illustration = ILLUSTRATIONS[item.id] || `<div style="opacity: 0.92; transform: scale(1.4);" aria-hidden="true">${iconSvg}</div>`;
       const isFav = FavoritesStore.has(item.id);
       const coverVisual = item.useRealImage
-        ? `<img src="${item.image}" alt="${escapeHtml(item.title)}" class="article-cover-img" />`
+        ? `<img src="/${item.image.replace(/^\//, '')}" alt="${escapeHtml(item.imageAlt || item.title)}" class="article-cover-img" />`
         : illustration;
 
       return `
@@ -2617,10 +2656,10 @@
           </div>
           <div class="article-body">
             <div class="article-meta-row">
-              <span class="article-meta-item">${ICONS.calendar} ${item.publishedAt}</span>
+              <span class="article-meta-item">${ICONS.calendar} ${item.publishedAt}${item.updatedAt ? `（更新：${item.updatedAt}）` : ''}</span>
               <span class="article-meta-item">${ICONS.mapPin} ${item.area}｜${item.priceRange}</span>
             </div>
-            <h3 class="article-title"><a href="#/posts/${item.id}">${item.title}</a></h3>
+            <h3 class="article-title"><a href="/posts/${item.id}/">${item.title}</a></h3>
             <p class="article-highlight">${item.highlight}</p>
             <div class="article-extra">
               <strong>推薦必點：</strong>${item.mustOrder}
@@ -2735,7 +2774,7 @@
               ${CATEGORIES.map(cat => {
                 const count = FOOD_ITEMS.filter(i => i.category === cat.slug).length;
                 return `
-                  <a href="#/category/${cat.slug}" class="category-card">
+                  <a href="/#/category/${cat.slug}" class="category-card">
                     <div class="category-icon" aria-hidden="true">${ICONS[cat.icon]}</div>
                     <div class="category-name">${cat.name}</div>
                     <p class="category-desc">${cat.description}</p>
@@ -2835,7 +2874,7 @@
                 <h2>不知道吃什麼？讓食物轉盤幫你決定</h2>
                 <p>支援全部隨機或指定分類抽取，還能排除不想吃的選項，三秒解決選擇困難。</p>
               </div>
-              <a href="#/wheel" class="btn-primary">
+              <a href="/#/wheel" class="btn-primary">
                 ${ICONS.compass}
                 <span>前往食物轉盤</span>
               </a>
@@ -3030,6 +3069,11 @@
       }
 
       const category = CATEGORIES.find(c => c.slug === item.category);
+      document.title = item.title + '｜我的美食地圖';
+      const descMeta = document.querySelector('meta[name="description"]');
+      if (descMeta) descMeta.setAttribute('content', item.highlight || item.title);
+      const canonical = document.querySelector('link[rel="canonical"]');
+      if (canonical) canonical.setAttribute('href', 'https://taiwan-food-map-lime.vercel.app/posts/' + item.id + '/');
       const related = FOOD_ITEMS
         .filter(p => p.category === item.category && p.id !== item.id)
         .slice(0, 2);
@@ -3069,7 +3113,7 @@
               <span class="article-cover-badge" style="top: 16px; left: 16px;">${category ? category.name : ''}・${item.subCategory}</span>
               ${item.isWeeklyPick ? `<span class="weekly-badge" style="top: 16px; right: 16px;">本週推薦</span>` : ''}
               ${item.useRealImage
-                ? `<img src="${item.image}" alt="${escapeHtml(item.title)}" class="article-cover-img" />`
+                ? `<img src="/${item.image.replace(/^\//, '')}" alt="${escapeHtml(item.title)}" class="article-cover-img" />`
                 : (ILLUSTRATIONS[item.id] || `<div style="transform: scale(1.9); opacity: 0.92;" aria-hidden="true">${category ? ICONS[category.icon] : ICONS.utensils}</div>`)
               }
             </div>
@@ -3099,7 +3143,7 @@
               </div>
 
               <div class="detail-highlight">
-                <h4>一句話亮點</h4>
+                <p class="highlight-title"><strong>一句話亮點</strong></p>
                 <p>${item.highlight}</p>
               </div>
 
@@ -3623,8 +3667,65 @@
       toggle.setAttribute('aria-expanded', String(isOpen));
     });
 
+    function renderFeedbackPage() {
+      document.title = '意見回饋｜我的美食地圖';
+      document.getElementById('app').innerHTML = `
+        <div class="container" style="max-width: 720px; margin: 0 auto; padding: 32px 20px 64px;">
+          <h1 class="detail-title">意見回饋</h1>
+          <p style="color: var(--coffee-muted); margin-bottom: 24px;">推薦店家、文章有錯、或對網站的建議，都歡迎告訴我們。送出後會建立一則紀錄，我們會盡快查看。</p>
+          <div id="feedbackBox">
+            <label style="display:block; margin-bottom:16px;">暱稱（選填）
+              <input id="fbName" type="text" maxlength="50" placeholder="怎麼稱呼你" style="display:block; width:100%; margin-top:6px; padding:12px; border:1px solid var(--border-color); border-radius:12px; background:var(--bg-card); color:var(--coffee-dark);" />
+            </label>
+            <label style="display:block; margin-bottom:16px;">Email（選填，需要回覆時填）
+              <input id="fbEmail" type="email" maxlength="100" placeholder="you@example.com" style="display:block; width:100%; margin-top:6px; padding:12px; border:1px solid var(--border-color); border-radius:12px; background:var(--bg-card); color:var(--coffee-dark);" />
+            </label>
+            <label style="display:block; margin-bottom:16px;">回饋類型
+              <select id="fbType" style="display:block; width:100%; margin-top:6px; padding:12px; border:1px solid var(--border-color); border-radius:12px; background:var(--bg-card); color:var(--coffee-dark);">
+                <option>推薦店家</option><option>文章錯誤</option><option>網站建議</option><option>其他</option>
+              </select>
+            </label>
+            <label style="display:block; margin-bottom:16px;">回饋內容 *
+              <textarea id="fbMessage" rows="6" maxlength="2000" placeholder="想說的話寫在這裡（5～2000 字）" style="display:block; width:100%; margin-top:6px; padding:12px; border:1px solid var(--border-color); border-radius:12px; background:var(--bg-card); color:var(--coffee-dark);"></textarea>
+            </label>
+            <input id="fbWebsite" type="text" tabindex="-1" autocomplete="off" style="position:absolute; left:-9999px;" aria-hidden="true" />
+            <p id="fbError" style="color:#C0392B; min-height:1.4em;"></p>
+            <button id="fbSubmit" class="btn-primary" style="padding:12px 28px;" onclick="submitFeedback()">送出回饋</button>
+          </div>
+        </div>`;
+    }
+
+    async function submitFeedback() {
+      const btn = document.getElementById('fbSubmit');
+      const err = document.getElementById('fbError');
+      const message = document.getElementById('fbMessage').value.trim();
+      if (message.length < 5) { err.textContent = '回饋內容至少寫 5 個字喔'; return; }
+      btn.disabled = true; btn.textContent = '送出中…'; err.textContent = '';
+      try {
+        const resp = await fetch('/api/feedback', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            name: document.getElementById('fbName').value,
+            email: document.getElementById('fbEmail').value,
+            type: document.getElementById('fbType').value,
+            message,
+            website: document.getElementById('fbWebsite').value
+          })
+        });
+        const data = await resp.json().catch(() => ({}));
+        if (!resp.ok) throw new Error(data.error || '送出失敗，請稍後再試');
+        document.getElementById('feedbackBox').innerHTML =
+          '<div style="background:var(--accent-orange-soft); border-left:4px solid var(--accent-orange); border-radius:12px; padding:20px;"><strong>謝謝你的回饋！</strong><p>已經收到，我們會盡快查看。</p></div>';
+      } catch (e) {
+        err.textContent = e.message;
+        btn.disabled = false; btn.textContent = '送出回饋';
+      }
+    }
+
     function renderApp() {
       const route = parseRoute();
+      if (route.view !== 'post') document.title = '我的美食地圖 | My Food Map';
       renderNavbar(route);
 
       if (route.view === 'category') {
@@ -3635,6 +3736,8 @@
         renderWheelPage();
       } else if (route.view === 'favorites') {
         renderFavoritesPage();
+      } else if (route.view === 'feedback') {
+        renderFeedbackPage();
       } else {
         renderHome();
       }
